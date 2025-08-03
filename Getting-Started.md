@@ -6,7 +6,7 @@ CamickCraft is a modpack centered around synergies between your weapons, spells,
 Make sure to have a general idea of which path you want to take, as it will dictate which parts of this guide will best benefit you. You can pursue both if you want!
 
 ## Actually Spawning In
-Upon loading, you may realize that CamickCraft isn't too far from vanilla for the first few steps. Grab some wood, craft some tools and wooden armor (that's new), and get mining. Once you get iron, that's where the real journey begins! Introduction guides for both the warrior and the mage can be found by clicking their respective links. However, some more general tips are also provided below.
+Upon loading, you may realize that CamickCraft isn't too far from vanilla for the first few steps. Grab some wood, craft some tools and wooden armor (that's new), and get mining. Once you get iron, that's where the real journey begins! Introduction guides for both the [warrior](https://github.com/DrTerria/CamickCraft/wiki/Warrior-Progression-Guide) and the mage can be found by clicking their respective links. Some more general tips are also provided below!
 
 ## General Tips
 One of the first decisions you will need to make is which enigmatic amulet to craft. The enigmatic amulet comes in many ~~shapes~~, ~~sizes~~, and colors, each with a different effect. However, all enigmatic amulets will store your items when you die (similar to the gravestone mod), which makes them a vital early-game charm. Check them out in EMI(JEI)!
