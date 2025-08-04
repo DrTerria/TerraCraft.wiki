@@ -11,6 +11,8 @@ Upon loading, you may realize that CamickCraft isn't too far from vanilla for th
 ## General Tips
 One of the first decisions you will need to make is which enigmatic amulet to craft. The enigmatic amulet comes in many ~~shapes~~, ~~sizes~~, and colors, each with a different effect. <ins>**All**</ins> enigmatic amulets will store your items when you die (similar to the gravestone mod), which makes them a vital early-game charm. Check them out in EMI(JEI)!
 
+Almost every accessory can be upgraded. You can find more information about how the accessory systems work here.
+
 > More coming soon
 
 
