@@ -2,7 +2,7 @@ Here, you can find suggested builds as you progress through the game. This page 
 
 ## Pre-Iron
 
-| **Swords** | **Bows** | **Armor** | **Accessories** |
+| **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
 -- | -- | -- | --
 | Wooden/Stone Sword | Regular Bow | Wooden Armor | Enigmatic Amulet 
 | Stone Axe | X | Bone Armor | Thorn Pendant 
@@ -11,6 +11,12 @@ Here, you can find suggested builds as you progress through the game. This page 
 ## Pre-Lich/Wroughtnaut
 This is just a progression benchmark. For fight-specific gear, please visit [The Night Lich](url) or [The Wroughtnaut](url).
 
-| **Swords** | **Bows** | **Armor** | **Accessories** |
+| **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
 -- | -- | -- | --
-| | | 
+| Copper/Silver/Iron Sword Varieties | Regular Bow | 
+| Stone Axe++ | Any primitive spell | 
+| Frostfall | X | 
+| Longsword of the Plague | X | 
+| Storm's Edge | X | 
+| Emberlash | X | 
+| Hiveheart | X | 
