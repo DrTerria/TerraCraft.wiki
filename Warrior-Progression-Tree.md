@@ -37,6 +37,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Ribboncleaver | X | X | Heavy Chain
 | Waxweaver/Wickpiercer | X | X | Charm of Strength
 | Soulrender | X | X | Cloud in a Bottle
+| Slumbering Lichblade | X | X | X
 
 ## Pre-Scylla/Ancient Remnant
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
@@ -48,10 +49,14 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Tainted Relic | X | X | Flame Pendant
 | Righteous Relic | X | X | Frost Robe
 | Hearthflame | X | X | Spore Sack
-| X | X | X | Gilded L2Artifacts Set
+| Waking Lichblade | X | X | Gilded L2Artifacts Set
+| Livyatan Axe | X | X | X
+| Icewhisper | X | X | X
 
 ## Pre-Dragon
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
 -- | -- | -- | --
+| | | |
+| | | |
 | | | |
 | | | |
