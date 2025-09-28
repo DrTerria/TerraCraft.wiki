@@ -49,3 +49,9 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Righteous Relic | X | X | Frost Robe
 | Hearthflame | X | X | Spore Sack
 | X | X | X | Gilded L2Artifacts Set
+
+## Pre-Dragon
+| **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
+-- | -- | -- | --
+| | | |
+| | | |
