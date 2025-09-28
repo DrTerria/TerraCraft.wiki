@@ -42,7 +42,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
 -- | -- | -- | --
 | Netherite Weapons | Netherite Bow | Netherite Armor | Fire Gauntlet
-| Twin Molten Edges | Nocturnal Bow | Upgraded Netherite Armor (if grind permits) | Rage Glove
+| Twin Molten Edges | Nocturnal Bow | Upgraded Netherite (if grind permits) | Rage Glove
 | Shadowsting | Obsidian/Netherite Arrows | Monstrous Helm | Vampiric Glove
 | Emberblade | X | Geomancer Set | Antidote Vessel
 | Tainted Relic | X | X | Flame Pendant
