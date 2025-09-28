@@ -38,7 +38,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Waxweaver/Wickpiercer | X | X | Charm of Strength
 | Soulrender | X | X | Cloud in a Bottle
 
-## Pre-Scylla/Ancient Remanent
+## Pre-Scylla/Ancient Remnant
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
 -- | -- | -- | --
 | Netherite Weapons | Netherite Bow | Netherite Armor | Fire Gauntlet
