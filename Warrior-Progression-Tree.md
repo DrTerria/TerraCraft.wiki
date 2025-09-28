@@ -13,10 +13,10 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
 -- | -- | -- | --
-| Copper/Silver/Iron Sword Varieties | Regular Bow | 
-| Stone Axe++ | Any primitive spell | 
-| Frostfall | X | 
-| Longsword of the Plague | X | 
-| Storm's Edge | X | 
-| Emberlash | X | 
-| Hiveheart | X | 
+| Copper/Silver/Iron Sword Varieties | Regular Bow | Iron/Silver/Copper Armor | Running Shoes
+| Stone Axe++ | Any primitive spell | Warrior Armor | Feral Claws
+| Frostfall | X | Heavy Armor | Pocket Piston
+| Longsword of the Plague | X |  X | Iron Ring
+| Storm's Edge | X | X | X
+| Emberlash | X | X | X
+| Hiveheart | X | X | X
