@@ -31,7 +31,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 -- | -- | -- | --
 | Axe of a Thousand Metals | Diamond Bow | Diamond Armor | Power Glove
 | Magi-series of weapons | Obsidian Bow | Wrought Helm | Protection Head
-| Arcanethyest | Blaze Bow | Netherite Armor (if grind permits) | Leather Belt
+| Arcanethyst | Blaze Bow | Netherite Armor (if grind permits) | Leather Belt
 | Soulstealer | Obsidian Arrows | X | Obsidian Skull
 | Diamond Weapons | X | X | Exquisite Ring
 | Ribboncleaver | X | X | Heavy Chain
