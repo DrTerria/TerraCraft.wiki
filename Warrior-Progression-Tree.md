@@ -1,0 +1,1 @@
+Here, you can find suggested builds as you progress through the game. This page is meant to be more of a bare-bones refrence sheet. If you'd like a more in-depth guide with more information about specific builds or strategies, please refer to the [Warrior Progression Guide](https://github.com/DrTerria/CamickCraft/wiki/Warrior-Progression-Guide)
