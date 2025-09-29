@@ -32,7 +32,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Axe of a Thousand Metals | Diamond Bow | Diamond Armor | Power Glove
 | Magi-series of weapons | Obsidian Bow | Wrought Helm | Protection Head
 | Arcanethyst | Blaze Bow | Netherite Armor (if grind permits) | Leather Belt
-| Soulstealer | Obsidian Arrows | X | Obsidian Skull
+| Dual Soulstealer | Obsidian Arrows | X | Obsidian Skull
 | Diamond Weapons | X | X | Exquisite Ring
 | Ribboncleaver | X | X | Emblem of Adventurer
 | Waxweaver/Wickpiercer | X | X | Heavy Chain
@@ -43,7 +43,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
 -- | -- | -- | --
 | Netherite Weapons | Netherite Bow | Netherite Armor | Fire Gauntlet
-| Twin Molten Edges | Nocturnal Bow | Upgraded Netherite (if grind permits) | Rage Glove
+| Icewhisper | Nocturnal Bow | Upgraded Netherite (if grind permits) | Rage Glove
 | Shadowsting | Obsidian/Netherite Arrows | Monstrous Helm | Vampiric Glove
 | Emberblade | X | Geomancer Set | Antidote Vessel
 | Tainted Relic | X | X | Flame Pendant
@@ -51,14 +51,38 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Hearthflame | X | X | Spore Sack
 | Waking Lichblade | X | X | Gilded L2Artifacts Set
 | Livyatan Axe | X | X | Emblem of Monster Slayer
-| Icewhisper | X | X | Lost Engine
+| X | X | X | Lost Engine
 
-## Pre-Dragon
+## Pre-Dragon (Post-end)
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
 -- | -- | -- | --
 | Enigma | Ceranus | Diamond-Netherite | Cross Necklace
-| Awakened Lichblade | X | X | Heart of the Golem
-| Harbinger | X | X | Holy Locket
+| Awakened Lichblade | Void Assault Shoulder Weapon | X | Heart of the Golem
+| Harbinger | Tital Claws | X | Holy Locket
 | Sunfire | X | X | Desolate Pendant
 | Ancient Spear | X | X | Jellyfish Necklace
-| Astrape | X | X | X
+| Astrape | X | X | Blazing Grips
+| Whispherwind | X | X | Spatial Sign (recovery)
+| Void Forge | X | X | Reflecting Necklace
+
+## Pre-Ignis/Nightwarden
+| **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
+-- | -- | -- | --
+| Dragonsteel Weapons | Wrath of the Desert | Dragonsteel Armor | Crystal Heart
+| Thunderbrand | Cursed Bow | Bone-Reptile Armor | Amulet of Ascension
+| Star's Edge | X | Cursium Armor | X
+| Gauntlet of Maelstrom | X | X | X
+| Twisted Blade | X | X | X
+| Dual Annihilators | X | X | X
+| Flamewind | X | X | X
+| The Watcher | X | X | X
+| Gauntlet of Bulwark | X | X | X
+| Soul Render | X | X | X
+
+## Post-Ignis/Nightwarden
+| **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
+-- | -- | -- | --
+| Twin Molten Edges | X | Ignitum Armor | Etherium Core
+| Brimstone Claymore | X | X | Non-Euclidean Cube
+| The Incinerator | X | X | X
+| Caelestis | X | X | X
