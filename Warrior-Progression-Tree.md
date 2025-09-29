@@ -24,7 +24,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Longsword of the Plague | Any primitive spell | Steampunk Armor | Iron Ring
 | Storm's Edge | X | X | Quiver
 | Emberlash | X | X | Panic Necklace
-| Hiveheart | X | X | X
+| Hiveheart | X | X | Angel's Blessing
 
 ## Pre-Netherite Monstrosity/Nether Gauntlet (Post-Nether)
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
@@ -34,10 +34,10 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Arcanethyst | Blaze Bow | Netherite Armor (if grind permits) | Leather Belt
 | Soulstealer | Obsidian Arrows | X | Obsidian Skull
 | Diamond Weapons | X | X | Exquisite Ring
-| Ribboncleaver | X | X | Heavy Chain
-| Waxweaver/Wickpiercer | X | X | Charm of Strength
+| Ribboncleaver | X | X | Emblem of Adventurer
+| Waxweaver/Wickpiercer | X | X | Heavy Chain
 | Soulrender | X | X | Cloud in a Bottle
-| Slumbering Lichblade | X | X | X
+| Slumbering Lichblade | X | X | Magic Quartz Ring
 
 ## Pre-Scylla/Ancient Remnant
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
@@ -50,13 +50,15 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Righteous Relic | X | X | Frost Robe
 | Hearthflame | X | X | Spore Sack
 | Waking Lichblade | X | X | Gilded L2Artifacts Set
-| Livyatan Axe | X | X | X
-| Icewhisper | X | X | X
+| Livyatan Axe | X | X | Emblem of Monster Slayer
+| Icewhisper | X | X | Lost Engine
 
 ## Pre-Dragon
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
 -- | -- | -- | --
-| | | |
-| | | |
-| | | |
-| | | |
+| Enigma | Ceranus | Diamond-Netherite | Cross Necklace
+| Awakened Lichblade | X | X | Heart of the Golem
+| Harbinger | X | X | Holy Locket
+| Sunfire | X | X | Desolate Pendant
+| Ancient Spear | X | X | Jellyfish Necklace
+| Astrape | X | X | X
