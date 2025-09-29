@@ -23,7 +23,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Frostfall | Copper Arrows (cheap option) | Heavy Armor | Pocket Piston
 | Longsword of the Plague | Any primitive spell | Steampunk Armor | Iron Ring
 | Storm's Edge | X | X | Quiver
-| Emberlash | X | X | Panic Necklace
+| Dual Emberlashes | X | X | Panic Necklace
 | Hiveheart | X | X | Angel's Blessing
 
 ## Pre-Netherite Monstrosity/Nether Gauntlet (Post-Nether)
