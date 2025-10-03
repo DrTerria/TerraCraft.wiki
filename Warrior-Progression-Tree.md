@@ -62,8 +62,8 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Sunfire | X | X | Desolate Pendant
 | Ancient Spear | X | X | Jellyfish Necklace
 | Astrape | X | X | Blazing Grips
-| Whispherwind | X | X | Spatial Sign (recovery)
-| Void Forge | X | X | Reflecting Necklace
+| Void Forge | X | X | Spatial Sign (recovery)
+| X | X | X | Reflecting Necklace
 
 ## Pre-Ignis/Nightwarden
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
@@ -86,3 +86,4 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Brimstone Claymore | X | X | Non-Euclidean Cube
 | The Incinerator | X | X | X
 | Caelestis | X | X | X
+| Whispherwind | X | X | X
