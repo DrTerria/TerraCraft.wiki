@@ -25,6 +25,24 @@ Formula used for DPS with crits is (Dmg x Speed) + (Speed/2) x (Dmg x 1.5 - Dmg)
 * 15% chance to freeze enemy for 1s and deal 10 damage upon exiting the freeze.
 * Right click to encase in ice shell for 3s, gaining regen and purifying negative effects. 14s cooldown.
 * 1.5 hits/second
-* 10.5 dps (expected value) (_No Crit_)
-* 15 dps (expected value) (_Optimal Crit_)
+* Combo does 2x 4.8 damage swings and a 9.6 damage smash.
+* 11.1 dps (expected value) (_No Crit_)
+* 15.9 dps (expected value) (_Optimal Crit_)
 * 2.7 block reach
+
+## Hiveheart
+* Every 3 seconds, a bee will spawn and sting the target for 7 damage + inflict poison.
+* Upon right click, attack bee will be disabled and player will receive 20s regeneration (23 sec cooldown). 
+* 1 hit/second
+* Combo does 2x 9 damage swings and a 13.5 damage smash.
+* 13.833 dps (_No Crit_) 
+* 19.083 dps (_Optimal Crits_)
+* 3.5 block reach
+
+## Storm's Edge
+* Right-click to dash 12 blocks and hitting anything in path and applies 1x stack of speed and haste. 1x speed max, 5x haste max. 10s cooldown. Each hit reduces cooldown by 1s.
+* 2 hits/second (3.2 with 5x haste)
+* Combo does 2x slashes of 4.8, 6 damage and then a spin with 7.2 damage.
+* 12 dps (No haste) (_No Crits_)
+* 19.2 (5x haste stack) (_No Crits_)
+* Crit calculation left out due to odd timing - will review
