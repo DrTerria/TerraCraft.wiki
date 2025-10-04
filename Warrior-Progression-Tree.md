@@ -19,7 +19,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
 -- | -- | -- | --
 | Copper/Silver/Iron Sword Varieties | Iron/Emerald Bow | Iron/Silver/Copper Armor | Running Shoes
-| Stone Axe++ | Iron/Emerald/Amethyst Arrows | Warrior Armor | Feral Claws
+| Arcanethyst | Iron/Emerald/Amethyst Arrows | Warrior Armor | Feral Claws
 | Frostfall | Copper Arrows (cheap option) | Heavy Armor | Pocket Piston
 | Longsword of the Plague | Any primitive spell | Steampunk Armor | Iron Ring
 | Storm's Edge | X | X | Quiver
@@ -31,14 +31,13 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 -- | -- | -- | --
 | Axe of a Thousand Metals | Diamond Bow | Diamond Armor | Power Glove
 | Magi-series of weapons | Obsidian Bow | Wrought Helm | Protection Head
-| Arcanethyst | Blaze Bow | Netherite Armor (if grind permits) | Leather Belt
+| Netherite Weapons | Blaze Bow | Netherite Armor (if grind permits) | Leather Belt
 | Dual Soulstealer | Obsidian Arrows | Divine Armor | Obsidian Skull
 | Diamond Weapons | X | Prismarine Armor | Exquisite Ring
 | Ribboncleaver | X | X | Emblem of Adventurer
 | Waxweaver/Wickpiercer | X | X | Heavy Chain
 | Soulrender | X | X | Cloud in a Bottle
 | Slumbering Lichblade | X | X | Magic Quartz Ring
-| Netherite Weapons | X | X | X
 
 ## Pre-Scylla/Ancient Remnant
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
