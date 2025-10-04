@@ -46,3 +46,17 @@ Formula used for DPS with crits is (Dmg x Speed) + (Speed/2) x (Dmg x 1.5 - Dmg)
 * 12 dps (No haste) (_No Crits_)
 * 19.2 (5x haste stack) (_No Crits_)
 * Crit calculation left out due to odd timing - will review
+
+## Axe of a Thousand Metals
+* Has right-click sweep attack and shift-right-click shockwave attack that pulls enemies
+* 1.7 hits/second
+* 18.7 dps (_No Crits_)
+* 21.45 dps (_Optimal Crits_)
+
+## Decaying Relic
+* 1.6 hits/second
+* 16 dps (_No Crit_)
+* 21 dps (_Optimal Crit_)
+* Changes into magi-weapons via deep dark interactions
+
+
