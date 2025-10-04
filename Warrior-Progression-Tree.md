@@ -31,13 +31,13 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 -- | -- | -- | --
 | Axe of a Thousand Metals | Diamond Bow | Diamond Armor | Power Glove
 | Magi-series of weapons | Obsidian Bow | Wrought Helm | Protection Head
-| Netherite Weapons | Blaze Bow | Netherite Armor (if grind permits) | Leather Belt
+| Diamond/Netherite Weapons | Blaze Bow | Netherite Armor (if grind permits) | Leather Belt
 | Dual Soulstealer | Obsidian Arrows | Divine Armor | Obsidian Skull
-| Diamond Weapons | X | Prismarine Armor | Exquisite Ring
+| Slumbering Lichblade | X | Prismarine Armor | Exquisite Ring
 | Ribboncleaver | X | X | Emblem of Adventurer
 | Waxweaver/Wickpiercer | X | X | Heavy Chain
 | Soulrender | X | X | Cloud in a Bottle
-| Slumbering Lichblade | X | X | Magic Quartz Ring
+| X | X | X | Magic Quartz Ring
 
 ## Pre-Scylla/Ancient Remnant
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
