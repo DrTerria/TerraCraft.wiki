@@ -37,7 +37,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Ribboncleaver | X | X | Emblem of Adventurer
 | Waxweaver/Wickpiercer | X | X | Heavy Chain
 | Soulrender | X | X | Cloud in a Bottle
-| X | X | X | Magic Quartz Ring
+| Mjolnir | X | X | Magic Quartz Ring
 
 ## Pre-Scylla/Ancient Remnant
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
