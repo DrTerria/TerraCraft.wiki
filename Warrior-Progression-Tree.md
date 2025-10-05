@@ -63,7 +63,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Ancient Spear | X | X | Jellyfish Necklace
 | Astrape | X | X | Blazing Grips
 | Void Forge | X | X | Spatial Sign (recovery)
-| X | X | X | Reflecting Necklace
+| Tempest | X | X | Reflecting Necklace
 
 ## Pre-Ignis/Nightwarden
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
