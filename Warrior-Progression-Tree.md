@@ -38,6 +38,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Waxweaver/Wickpiercer | X | X | Heavy Chain
 | Soulrender | X | X | Cloud in a Bottle
 | Mjolnir | X | X | Magic Quartz Ring
+| Dormant Relic | X | X | X
 
 ## Pre-Scylla/Ancient Remnant
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
