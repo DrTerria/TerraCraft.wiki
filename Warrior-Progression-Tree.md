@@ -20,8 +20,8 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 -- | -- | -- | --
 | Copper/Silver/Iron Sword Varieties | Iron/Emerald Bow | Iron/Silver/Copper Armor | Running Shoes
 | Arcanethyst | Iron/Emerald/Amethyst Arrows | Warrior Armor | Feral Claws
-| Frostfall | Copper Arrows (cheap option) | Heavy Armor | Pocket Piston
-| Longsword of the Plague | Any primitive spell | Steampunk Armor | Iron Ring
+| Frostfall | Copper Arrows (cheap option) | Steampunk Armor  | Pocket Piston
+| Longsword of the Plague | Any primitive spell | X| Iron Ring
 | Storm's Edge | X | X | Quiver
 | Dual Emberlashes | X | X | Panic Necklace
 | Hiveheart | X | X | Angel's Blessing
@@ -33,7 +33,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Magi-series of weapons | Obsidian Bow | Wrought Helm | Protection Head
 | Diamond/Netherite Weapons | Blaze Bow | Netherite Armor (if grind permits) | Leather Belt
 | Dual Soulstealer | Obsidian Arrows | Divine Armor | Obsidian Skull
-| Slumbering Lichblade | X | Prismarine Armor | Exquisite Ring
+| Slumbering Lichblade | Heavy Armor | Prismarine Armor | Exquisite Ring
 | Ribboncleaver | X | X | Emblem of Adventurer
 | Waxweaver/Wickpiercer | X | X | Heavy Chain
 | Soulrender | X | X | Cloud in a Bottle
