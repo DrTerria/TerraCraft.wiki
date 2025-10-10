@@ -38,21 +38,21 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Waxweaver/Wickpiercer | X | X | Heavy Chain
 | Soulrender | X | X | Cloud in a Bottle
 | Mjolnir | X | X | Magic Quartz Ring
-| Dormant Relic | X | X | X
+| Dormant Relic | X | X | Vampiric Glove
 
 ## Pre-Scylla/Ancient Remnant
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
 -- | -- | -- | --
 | Livyatan Axe | Netherite Bow | Netherite Armor | Fire Gauntlet
 | Icewhisper | Nocturnal Bow | Upgraded Netherite (if grind permits) | Rage Glove
-| Waking Lichblade | Obsidian/Netherite Arrows | Monstrous Helm | Vampiric Glove
+| Waking Lichblade | Obsidian/Netherite Arrows | Monstrous Helm | Lost Engine
 | Emberblade | X | Geomancer Set | Antidote Vessel
 | Tainted Relic | X | X | Flame Pendant
 | Righteous Relic | X | X | Frost Robe
 | Hearthflame | X | X | Spore Sack
 | X | X | X | Gilded L2Artifacts Set
 | X | X | X | Emblem of Monster Slayer
-| X | X | X | Lost Engine
+| X | X | X | X
 
 ## Pre-Dragon (Post-end)
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
