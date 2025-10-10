@@ -52,7 +52,6 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Hearthflame | X | X | Spore Sack
 | X | X | X | Gilded L2Artifacts Set
 | X | X | X | Emblem of Monster Slayer
-| X | X | X | X
 
 ## Pre-Dragon (Post-end)
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
