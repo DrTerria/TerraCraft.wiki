@@ -25,6 +25,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Storm's Edge | X | X | Quiver
 | Dual Emberlashes | X | X | Panic Necklace
 | Hiveheart | X | X | Angel's Blessing
+| X | X | X | Antidote Vessel
 
 ## Pre-Netherite Monstrosity/Nether Gauntlet (Post-Nether)
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
@@ -46,10 +47,10 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Livyatan Axe | Netherite Bow | Netherite Armor | Fire Gauntlet
 | Icewhisper | Nocturnal Bow | Upgraded Netherite (if grind permits) | Rage Glove
 | Waking Lichblade | Obsidian/Netherite Arrows | Monstrous Helm | Emblem of Monster Slayer
-| Emberblade | X | Geomancer Set | Antidote Vessel
+| Emberblade | X | Geomancer Set | Spore Sack
 | Tainted Relic | X | X | Flame Pendant
 | Righteous Relic | X | X | Frost Robe
-| Hearthflame | X | X | Spore Sack
+| Hearthflame | X | X | X
 
 ## Pre-Dragon (Post-end)
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
