@@ -45,13 +45,11 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 -- | -- | -- | --
 | Livyatan Axe | Netherite Bow | Netherite Armor | Fire Gauntlet
 | Icewhisper | Nocturnal Bow | Upgraded Netherite (if grind permits) | Rage Glove
-| Waking Lichblade | Obsidian/Netherite Arrows | Monstrous Helm | Lost Engine
+| Waking Lichblade | Obsidian/Netherite Arrows | Monstrous Helm | Emblem of Monster Slayer
 | Emberblade | X | Geomancer Set | Antidote Vessel
 | Tainted Relic | X | X | Flame Pendant
 | Righteous Relic | X | X | Frost Robe
 | Hearthflame | X | X | Spore Sack
-| X | X | X | Gilded L2Artifacts Set
-| X | X | X | Emblem of Monster Slayer
 
 ## Pre-Dragon (Post-end)
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
@@ -64,6 +62,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Astrape | X | X | Blazing Grips
 | Void Forge | X | X | Spatial Sign (recovery)
 | Tempest | X | X | Reflecting Necklace
+| X | X | X | Lost Engine
 
 ## Pre-Ignis/Nightwarden
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
