@@ -58,11 +58,11 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Enigma | Ceranus | Diamond-Netherite | Cross Necklace
 | Awakened Lichblade | Void Assault Shoulder Weapon | X | Heart of the Golem
 | Harbinger | Tital Claws | X | Holy Locket
-| Sunfire | X | X | Desolate Pendant
+| Tempest | X | X | Desolate Pendant
 | Ancient Spear | X | X | Jellyfish Necklace
 | Astrape | X | X | Blazing Grips
 | Void Forge | X | X | Spatial Sign (recovery)
-| Tempest | X | X | Reflecting Necklace
+| X | X | X | Reflecting Necklace
 | X | X | X | Lost Engine
 
 ## Pre-Ignis/Nightwarden
@@ -78,6 +78,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | The Watcher | X | X | X
 | Gauntlet of Bulwark | X | X | X
 | Soul Render | X | X | X
+| Sunfire | X | X | X
 
 ## Post-Ignis/Nightwarden
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
