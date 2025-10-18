@@ -1,4 +1,4 @@
-Welcome to the CamickCraft wiki!
+Welcome to the TerraCraft wiki!
 
 Here, most important aspects of the modpack will be covered along with progression guides and item recommendations.
 
