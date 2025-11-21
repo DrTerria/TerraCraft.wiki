@@ -58,7 +58,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Enigma | Ceranus | Diamond-Netherite | Cross Necklace
 | Awakened Lichblade | Void Assault Shoulder Weapon | X | Heart of the Golem
 | Harbinger | Tital Claws | X | Holy Locket
-| Tempest | X | X | Desolate Pendant
+| Tempest (if you manage to find some dragon blood) | X | X | Desolate Pendant
 | Ancient Spear | X | X | Jellyfish Necklace
 | Astrape | X | X | Blazing Grips
 | Void Forge | X | X | Spatial Sign (recovery)
