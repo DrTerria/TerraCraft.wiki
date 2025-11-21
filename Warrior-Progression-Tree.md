@@ -55,12 +55,12 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 ## Pre-Dragon (Post-end)
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
 -- | -- | -- | --
-| Enigma | Ceranus | Diamond-Netherite | Cross Necklace
+| Enigma | Astrape | Diamond-Netherite | Cross Necklace
 | Awakened Lichblade | Void Assault Shoulder Weapon | X | Heart of the Golem
 | Harbinger | Tital Claws | X | Holy Locket
-| Tempest | Astrape | X | Desolate Pendant
+| Tempest | X | X | Desolate Pendant
 | Void Forge | X | X | Jellyfish Necklace
-| X | X | X | Blazing Grips
+| Ceranus | X | X | Blazing Grips
 | X | X | X | Spatial Sign (recovery)
 | X | X | X | Reflecting Necklace
 | X | X | X | Lost Engine
