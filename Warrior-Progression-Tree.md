@@ -59,9 +59,9 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Awakened Lichblade | Void Assault Shoulder Weapon | X | Heart of the Golem
 | Harbinger | Tital Claws | X | Holy Locket
 | Tempest | X | X | Desolate Pendant
-| Ancient Spear | X | X | Jellyfish Necklace
+| Void Forge | X | X | Jellyfish Necklace
 | Astrape | X | X | Blazing Grips
-| Void Forge | X | X | Spatial Sign (recovery)
+| X | X | X | Spatial Sign (recovery)
 | X | X | X | Reflecting Necklace
 | X | X | X | Lost Engine
 
