@@ -69,7 +69,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Dragonsteel Weapons | Wrath of the Desert | Dragonsteel Armor | Crystal Heart
 | Thunderbrand | Cursed Bow | Bone-Reptile Armor | Amulet of Ascension
 | Star's Edge | X | Cursium Armor | X
-| Gauntlet of Maelstrom | X | X | X
+| Gauntlet of Maelstrom | X | Dragon Scale Armor | X
 | Twisted Blade | X | X | X
 | Dual Annihilators | X | X | X
 | Flamewind | X | X | X
