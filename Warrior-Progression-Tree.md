@@ -61,7 +61,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Tempest | X | X | Desolate Pendant
 | Void Forge | X | X | Jellyfish Necklace
 | Ceranus | X | X | Reflecting Necklace
-| X | X | X | Spatial Sign (recovery)
+| Gauntlet of Maelstrom | X | X | Spatial Sign (recovery)
 
 ## Pre-Ignis/Nightwarden
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
@@ -69,14 +69,12 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Dragonsteel Weapons | Wrath of the Desert | Dragonsteel Armor | Crystal Heart
 | Thunderbrand | Cursed Bow | Bone-Reptile Armor | Amulet of Ascension
 | Star's Edge | X | Cursium Armor | X
-| Gauntlet of Maelstrom | X | Dragon Scale Armor | X
+| Sunfire | X | Dragon Scale Armor | X
 | Twisted Blade | X | X | X
 | Dual Annihilators | X | X | X
 | Flamewind | X | X | X
 | The Watcher | X | X | X
-| Gauntlet of Bulwark | X | X | X
 | Soul Render | X | X | X
-| Sunfire | X | X | X
 
 ## Post-Ignis/Nightwarden
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
