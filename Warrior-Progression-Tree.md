@@ -50,7 +50,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Emberblade | X | Geomancer Set | Spore Sack
 | Tainted Relic | X | X | Flame Pendant
 | Righteous Relic | X | X | Frost Robe
-| Hearthflame | X | X | X
+| Hearthflame | X | X | Lost Engine
 
 ## Pre-Dragon (Post-end)
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
@@ -60,10 +60,8 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Harbinger | Tidal Claws | X | Holy Locket
 | Tempest | X | X | Desolate Pendant
 | Void Forge | X | X | Jellyfish Necklace
-| Ceranus | X | X | Lost Engine
+| Ceranus | X | X | Reflecting Necklace
 | X | X | X | Spatial Sign (recovery)
-| X | X | X | Reflecting Necklace
-| X | X | X | X
 
 ## Pre-Ignis/Nightwarden
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
