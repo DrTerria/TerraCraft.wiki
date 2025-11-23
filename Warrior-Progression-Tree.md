@@ -60,10 +60,10 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Harbinger | Tidal Claws | X | Holy Locket
 | Tempest | X | X | Desolate Pendant
 | Void Forge | X | X | Jellyfish Necklace
-| Ceranus | X | X | Blazing Grips
+| Ceranus | X | X | Lost Engine
 | X | X | X | Spatial Sign (recovery)
 | X | X | X | Reflecting Necklace
-| X | X | X | Lost Engine
+| X | X | X | X
 
 ## Pre-Ignis/Nightwarden
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
