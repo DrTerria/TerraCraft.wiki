@@ -71,7 +71,6 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Star's Edge | X | Cursium Armor | X
 | Sunfire | X | Dragon Scale Armor | X
 | Twisted Blade | X | X | X
-| Dual Annihilators | X | X | X
 | Flamewind | X | X | X
 | The Watcher | X | X | X
 | Soul Render | X | X | X
