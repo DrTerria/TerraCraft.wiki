@@ -51,6 +51,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Tainted Relic | X | X | Flame Pendant
 | Righteous Relic | X | X | Frost Robe
 | Hearthflame | X | X | Lost Engine
+| X | X | X | Promise of the Earth
 
 ## Pre-Dragon (Post-end)
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
