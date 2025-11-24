@@ -51,7 +51,6 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Tainted Relic | X | X | Flame Pendant
 | Righteous Relic | X | X | Frost Robe
 | Hearthflame | X | X | Lost Engine
-| X | X | X | Promise of the Earth
 
 ## Pre-Dragon (Post-end)
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
@@ -63,6 +62,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Void Forge | X | X | Jellyfish Necklace
 | Ceranus | X | X | Reflecting Necklace
 | Gauntlet of Maelstrom | X | X | Spatial Sign (recovery)
+| X | X | X | Promise of the Earth
 
 ## Pre-Ignis/Nightwarden
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
