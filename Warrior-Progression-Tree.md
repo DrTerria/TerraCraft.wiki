@@ -68,7 +68,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 -- | -- | -- | --
 | Dragonsteel Weapons | Wrath of the Desert | Dragonsteel Armor | Crystal Heart
 | Thunderbrand | Cursed Bow | Bone-Reptile Armor | Amulet of Ascension
-| Star's Edge | X | Cursium Armor | X
+| Star's Edge | X | Cursium Armor | Etherium Core
 | Sunfire | X | Dragon Scale Armor | X
 | Twisted Blade | X | X | X
 | Flamewind | X | X | X
@@ -78,8 +78,8 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 ## Post-Ignis/Nightwarden
 | **Melee Weapons** | **Ranged Weapons** | **Armor** | **Accessories** |
 -- | -- | -- | --
-| Twin Molten Edges | X | Ignitum Armor | Etherium Core
-| Brimstone Claymore | X | X | Non-Euclidean Cube
+| Twin Molten Edges | X | Ignitum Armor | Non-Euclidean Cube
+| Brimstone Claymore | X | X | X
 | The Incinerator | X | X | X
 | Caelestis | X | X | X
 | Whispherwind | X | X | X
