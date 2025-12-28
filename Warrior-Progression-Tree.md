@@ -1,7 +1,5 @@
 Here, you can find suggested items as you progress through the game. This page is meant to be more of a bare-bones reference sheet. If you'd like a more in-depth guide with more information about specific builds or strategies, please refer to the [Warrior Progression Guide](https://github.com/DrTerria/CamickCraft/wiki/Warrior-Progression-Guide). 
 
-This mostly leaves out L2Artifacts sets due to their highly specific play-style requirements. Sets that are generally well suited for progression will be listed. Please check out the [Guide To L2Artifacts](url) for more information on these accessories.
-
 These items are listed in the order of when you should get them and are not formatted for certain builds. Many items continue to be very useful well past when they are listed on this progression tree. This should be treated as a reference for what suggested items are available to you at your point in progression. Some early armors, such as the warrior armor, can be _VERY_ good and last you well until netherite if used in the right build, so please take the above comment seriously.
 
 Only accessories pertaining to usefulness in combat are listed. For accessories of general use, please check out [General Accessories](url).
