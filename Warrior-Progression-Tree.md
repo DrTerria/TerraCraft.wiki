@@ -33,7 +33,7 @@ This is just a progression benchmark. For fight-specific gear, please visit [The
 | Diamond/Netherite Weapons | Blaze Bow | Netherite Armor (if grind permits) | Leather Belt
 | Dual Soulstealer | Obsidian Arrows | Divine Armor | Obsidian Skull
 | Slumbering Lichblade | Heavy Armor | Prismarine Armor | Exquisite Ring
-| Ribboncleaver | X | X | Emblem of Adventurer
+| Ribboncleaver | X | X | Emblem of Adventure
 | Waxweaver/Wickpiercer | X | X | Heavy Chain
 | Soulrender | X | X | Cloud in a Bottle
 | Mjolnir | X | X | Magic Quartz Ring
