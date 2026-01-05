@@ -5,7 +5,7 @@ These items are listed in the order of when you should get them and are not form
 ## Pre-Lich/Wroughtnaut
 This is just a progression benchmark and not strict. For fight-specific gear, please visit [The Night Lich](url) or [The Wroughtnaut](url). This is the case for all boss benchmarks. For a walk-through on boss progression, please visit the [Warrior Boss Progression Tree](url).
 
-| **Notable Spells** | **Spellbooks** | **Staves* | **Armor** | **Accessories** |
+| **Notable Spells** | **Spellbooks** | **Staves** | **Armor** | **Accessories** |
 -- | -- | -- | -- | --
 | | Flimsy Journal | Graybeard Staff | Wandering Magician | Silver Ring
 | | Novice Spellbook | Artificer's Cane | Tarnished Crown | Any Echo (e.g. Holy Echo)
