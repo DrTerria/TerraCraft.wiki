@@ -6,7 +6,7 @@ TerraCraft is a modpack centered around synergies between your weapons, spells, 
 Make sure to have a general idea of which path you want to take, as it will dictate which parts of this guide will best benefit you. Pursuing both is definitely an option too!
 
 ## Actually Spawning In
-Upon loading, you may realize that TerraCraft isn't too far from vanilla for the first few steps. Grab some wood, craft some tools and wooden armor (that's new), and get mining. Once you get iron, that's where the real journey begins! Introduction guides for both the [warrior](https://github.com/DrTerria/TerraCraft/wiki/Warrior-Progression-Guide) and the mage can be found by clicking their respective links. Some more general tips are also provided below!
+Upon loading, you may realize that TerraCraft isn't too far from vanilla for the first few steps. Grab some wood, craft some tools and wooden armor + bramblethorn (that's new), and get mining. Once you get iron, that's where the real journey begins! Introduction guides for both the [warrior](https://github.com/DrTerria/TerraCraft/wiki/Warrior-Progression-Guide) and the mage can be found by clicking their respective links. Some more general tips are also provided below!
 
 Almost every accessory can be upgraded. You can find more information about how the accessory systems work here.
 
