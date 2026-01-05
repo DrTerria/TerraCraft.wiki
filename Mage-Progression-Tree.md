@@ -8,6 +8,12 @@ This is just a progression benchmark and not strict. For fight-specific gear, pl
 | **Notable Spells** | **Spellbooks** | **Staves* | **Armor** | **Accessories** |
 -- | -- | -- | -- | --
 | | Flimsy Journal | Graybeard Staff | Wandering Magician | Silver Ring
-| | X | Artificer's Cane | X | Any Echo (e.g. Holy Echo)
-| | X | X | X | Ring of Recovery
+| | Novice Spellbook | Artificer's Cane | Tarnished Crown | Any Echo (e.g. Holy Echo)
+| | X | X | X | Amethyst Resonance Charm
+
+## Pre-Netherite Monstrosity/Nether Gauntlet (Post-Nether)
+| **Notable Spells** | **Spellbooks** | **Staves* | **Armor** | **Accessories** |
+-- | -- | -- | -- | --
+| | Mage's Spellbook |  | | Ring of Recovery
+
 
