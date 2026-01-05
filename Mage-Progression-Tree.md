@@ -9,5 +9,5 @@ This is just a progression benchmark and not strict. For fight-specific gear, pl
 -- | -- | -- | -- | --
 | | Flimsy Journal | Graybeard Staff | Wandering Magician | Silver Ring
 | | X | Artificer's Cane | X | Any Echo (e.g. Holy Echo)
-| | X | X | Ring of Recovery
+| | X | X | X | Ring of Recovery
 
