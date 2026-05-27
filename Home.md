@@ -3,9 +3,8 @@ Welcome to the TerraCraft wiki!
 Here, most important aspects of the modpack will be covered along with progression guides and item recommendations.
 
 Huge thanks to our contributors:
-* Terraminium (Terria)
-* Razorsaber
-* Epicbenfrog
+* Terraminium
+* ThatGenericDude
 
 Here are some completed pages:
 * The [Warrior Progression Tree](https://github.com/DrTerria/TerraCraft/wiki/Warrior-Progression-Tree)
